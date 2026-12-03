@@ -108,7 +108,7 @@
 		// Extract all image sources into a single array
 		const projImgs = portfolioData.projects.map((item) => item.img);
 		// experience entries are plain strings, not objects
-		const certImgs = portfolioData.experience
+		const certImgs = portfolioData.experience;
 		const allImages = [...projImgs, ...certImgs];
 
 		// Preload all images simultaneously in parallel and store in shared map
@@ -412,14 +412,14 @@
 	<a
 		href={resolve('/resume.pdf')}
 		download="Resume_{portfolioData.personal.name}.pdf"
-		aria-label="Download CV"
+		aria-label="Download Resume"
 		class="group fixed right-4 bottom-4 z-50 flex h-10 w-10 items-center justify-center rounded-full border border-text-main/10 bg-bg-main/70 text-text-sub backdrop-blur-sm transition-all duration-300 hover:border-accent hover:text-accent md:right-6 md:bottom-6 md:h-12 md:w-12"
 	>
 		<!-- Tooltip -->
 		<span
 			class="pointer-events-none absolute right-full mr-3 rounded-md border border-accent/30 bg-bg-main/90 px-4 py-3 text-lg whitespace-nowrap text-accent opacity-0 backdrop-blur-sm transition-all duration-300 group-hover:opacity-100"
 		>
-			Download CV
+			Download Resume
 		</span>
 
 		<svg

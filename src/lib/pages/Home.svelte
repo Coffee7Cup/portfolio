@@ -34,7 +34,12 @@
 	<div class="pointer-events-none absolute inset-0 z-10 p-3">
 		<div class="flex h-screen w-screen flex-col items-center justify-center leading-none">
 			<h1 class="sr-only">Yashwanth — Systems & Fullstack Engineer Portfolio</h1>
-			<div aria-hidden="true" class="scale-x-130 scale-y-70 font-stroke-clean text-[1.8rem] md:text-[7rem]">Hey,</div>
+			<div
+				aria-hidden="true"
+				class="scale-x-130 scale-y-70 font-stroke-clean text-[1.8rem] md:text-[7rem]"
+			>
+				Hey,
+			</div>
 			<div
 				aria-hidden="true"
 				class="scale-x-130 scale-y-70 font-stroke-clean text-[1.8rem] sm:text-6xl md:text-[7rem]"
