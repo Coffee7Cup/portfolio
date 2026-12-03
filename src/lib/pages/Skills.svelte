@@ -26,7 +26,8 @@
 		Postgresql,
 		MysqlIcon,
 		MongodbIcon,
-		Archlinux
+		Archlinux,
+		DockerIcon
 	} from '@dev.icons/svelte/mono';
 	import { onMount } from 'svelte';
 	gsap.registerPlugin(ScrollTrigger);
@@ -201,6 +202,12 @@
 					icon: Fedora,
 					name: 'Fedora',
 					why_this: 'Cutting-edge packages, stability, and minimalist ricing configurations.'
+				},
+				{
+					icon: DockerIcon,
+					name: 'Docker',
+					why_this:
+						'Setting up everytime and taking care of every environment is hare, Hence I use Docker and Docker compose.'
 				},
 				{
 					icon: Wayland,

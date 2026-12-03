@@ -112,11 +112,13 @@
 		class="flex min-h-10 max-w-xs items-center gap-2 rounded-lg border border-accent/40 bg-bg-main/50 px-3 py-1.5 text-sm font-medium text-text-main shadow-lg backdrop-blur-sm transition-all"
 	>
 		<span class="leading-tight">{lastText}</span>
-		<img
-			src={`${base}/comp/${companion}.svg`}
-			alt="comp"
-			class="h-7 w-7 shrink-0 transition-transform"
-			style="transform: rotate({arrowRotation}deg);"
-		/>
+		{#if pointTo !== 'default'}
+			<img
+				src={`${base}/comp/${companion}.svg`}
+				alt="comp"
+				class="h-7 w-7 shrink-0 transition-transform"
+				style="transform: rotate({arrowRotation}deg);"
+			/>
+		{/if}
 	</div>
 </div>
