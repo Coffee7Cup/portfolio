@@ -249,7 +249,7 @@
 						download={`Resume_${personal.name}`}
 						class="bor mt-2 flex items-center justify-center rounded-xl border-1 border-accent bg-bg-main px-6 py-3.5 font-stroke-clean text-sm font-bold tracking-wider text-accent uppercase transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_20px_rgba(255,0,0,0.4)] active:scale-[0.98]"
 					>
-						Download CV
+						Download Resume
 					</a>
 				</form>
 
