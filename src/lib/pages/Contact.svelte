@@ -3,9 +3,10 @@
 	import GrainyText from '$lib/components/GrainyText.svelte';
 	import { gsap } from 'gsap';
 	import { ScrollTrigger } from 'gsap/ScrollTrigger';
-	import { GithubIcon, Linkerd, Twitter } from '@dev.icons/svelte/mono';
+	import { GithubIcon} from '@dev.icons/svelte/mono';
 	import { browser } from '$app/environment';
 	import linkedin from '$lib/assets/linkedin.svg';
+  import leetcode from '$lib/assets/leetcode.svg'
 	import { resolve } from '$app/paths';
 
 	gsap.registerPlugin(ScrollTrigger);
@@ -168,6 +169,17 @@
 								<img src={linkedin} alt="linkedin" class="h-5 w-5 text-white" />
 							{/if}
 							<span class="text-text-main">LinkedIn</span>
+						</a>
+            <a
+							href={personal.leetcode}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="flex items-center gap-2 rounded-xl border border-text-main/10 bg-text-main/5 px-5 py-3 font-main text-sm font-medium text-accent transition-all duration-300 hover:border-accent hover:text-accent hover:shadow-[0_0_15px_rgba(255,0,0,0.15)]"
+						>
+							{#if browser}
+								<img src={leetcode} alt="leetcode" class="h-5 w-5 text-white" />
+							{/if}
+							<span class="text-text-main">Leetcode</span>
 						</a>
 					</div>
 				</div>

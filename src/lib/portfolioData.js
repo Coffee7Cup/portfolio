@@ -7,6 +7,7 @@ export const portfolioData = {
     email: 'yashwanthsaik444@gmail.com',
     github: 'https://github.com/coffee7cup',
     linkedin: 'https://www.linkedin.com/in/kategaru-yashwanth-sai-252486334',
+    leetcode: 'https://leetcode.com/u/coffee7cup/'
   },
   about: {
     bio: 'I\'m a systems and fullstack engineer focused on building high-performance, minimalist digital infrastructure. From writing low-level Wayland tools in Rust and concurrent backends in Go, to crafting granular, VDOM-free frontends in Svelte and native Android apps in Compose, I build for speed, efficiency, and deep OS integration.',
