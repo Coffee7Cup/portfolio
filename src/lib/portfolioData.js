@@ -6,7 +6,7 @@ export const portfolioData = {
     bio: 'I\'m a developer focused on building clean, efficient, and user-centric digital experiences. I specialize in systems programming, custom networking architectures, and crafting responsive frontend interfaces.',
     email: 'yashwanthsaik444@gmail.com',
     github: 'https://github.com/coffee7cup',
-    linkedin: 'https://www.linkedin.com/in/kategaru-yashwanth-sai-252486334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
+    linkedin: 'https://www.linkedin.com/in/kategaru-yashwanth-sai-252486334',
   },
   about: {
     bio: 'I\'m a systems and fullstack engineer focused on building high-performance, minimalist digital infrastructure. From writing low-level Wayland tools in Rust and concurrent backends in Go, to crafting granular, VDOM-free frontends in Svelte and native Android apps in Compose, I build for speed, efficiency, and deep OS integration.',
